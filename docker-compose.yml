@@ -1,0 +1,5 @@
+services:
+  recipes:
+    build: .
+    ports:
+      - "8080:8080"
