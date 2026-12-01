@@ -6,7 +6,7 @@ val doobieVersion = "1.0.0-RC14"
 lazy val root = project
   .in(file(""))
   .enablePlugins(JavaAppPackaging)
-  .Compile / mainClass := Some("com.mathin.Main")
+//  .Compile / mainClass := Some("com.mathin.Main")
   .settings(
     name := "recipes",
     version := "0.1.0-SNAPSHOT",
